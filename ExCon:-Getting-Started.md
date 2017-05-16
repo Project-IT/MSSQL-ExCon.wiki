@@ -19,6 +19,7 @@ This code relies on the following repositories
 * javax.*
 * com.google.code.gson
 ___
+## Compilation
 It is recommended to compile this code using the Atlassian SDK Command 'atlas-mvn package' (without quotes.
-This is because IDE's or other compilers might have a hard time with the springboard scanner runtime and might not import repos from the  pom.xml-file.
-___
+This is because IDE's or other compilers might have a hard time with the springboard scanner runtime and might not import repos from the  pom.xml-file.  
+Look for the .JAR in the target folder after compiling with the above-mentioned command and upload that to your Confluence Server!
