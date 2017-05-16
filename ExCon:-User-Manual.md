@@ -18,3 +18,11 @@ Every time a user wants to sync his/her Outlook Calendar he/she can press the na
 In this menu, the user would enter their **Outlook Email Account**, **Outlook Password** and the **name** of the Calendar you want to put your events into.  
 
 ![](http://i.imgur.com/VExL4Vx.png)
+
+## Only All-Day Events
+The way our code works is, it checks if the events in Outlook are marked as All-Day events and only retrieves them. This was decided along with our product owner since they only wanted Vacation Events to be synced and All-Day is a good indication of a vacation.  
+
+You are free to change the source code to include all types of events.
+
+### Results
+After performing these steps, you should see your Outlook Events tagged as **All-Day** events show up in the Confluence Calendar with the associated account in front of the event name. This is to show everyone who views the Team Calendar who added the events.
