@@ -1,4 +1,4 @@
-# Welcome to the ExCon Getting Started Guide!
+# ExCon Getting Started Guide!
 ___
 ### What it does
 * This is a **plug-in** aimed at synchronizing and connecting the Microsoft Outlook Calendar with the Confluence Team Calendar using [Exchange Web-Services](https://github.com/OfficeDev/ews-java-api) and SQL.
