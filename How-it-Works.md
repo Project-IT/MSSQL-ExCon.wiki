@@ -29,3 +29,8 @@ This function converts the outlook event time (which is defined in Unix Epoch Ti
 ### ParentID
 To know what calendar you want to put your events into we go through the database and see if there are any calendar names matching the one you have entered. If you enter an incorrect name, no events will be pushed. 
 
+# EventMapper
+Probably the most algorithm intensive function is the EventMapper. For each event it looks through the database to see if that event already exists and if it does it calls EventUpdater (which is just like EventInserter) and updates known events. If the events are new, they are mapped to the **OutlookUIDtable** with the email address and the subcalendarID. 
+
+# EventDeleter
+Another complicated function. Basically, it compares the Unique IDs of the events gotten from Outlook in that pass of the synchronization and the Unique IDs already stored in the database. If the database has any IDs left over after this comparison, they are deleted from both tables. This is done at the end of every sync.
