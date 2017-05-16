@@ -1,4 +1,4 @@
-## Welcome to the ExCon wiki!
+## Welcome to the ExCon wiki (for Microsoft SQL)!
 ___
 ##### This is a school project
 We have developed this for the course ID1003 for the Royal Institute of Technology (KTH) in Sweden.
