@@ -17,4 +17,4 @@ Every time a user wants to sync his/her Outlook Calendar he/she can press the na
 [PIC OF NAV BUTTON]
 In this menu, the user would enter their **Outlook Email Account**, **Outlook Password** and the **name** of the Calendar you want to put your events into.  
 
-![] (http://i.imgur.com/VExL4Vx.png)
+![](http://i.imgur.com/VExL4Vx.png)
