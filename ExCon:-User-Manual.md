@@ -19,6 +19,8 @@ In this menu, the user would enter their **Outlook Email Account**, **Outlook Pa
 
 ![](http://i.imgur.com/VExL4Vx.png)
 
+> Be patient! Our plug-in is logging into your Outlook account and that takes a while. The event fetching runs at ~nlog(n) time though so even if you have a lot of events it should not take that long after it has logged in!
+
 ## Only All-Day Events
 The way our code works is, it checks if the events in Outlook are marked as All-Day events and only retrieves them. This was decided along with our product owner since they only wanted Vacation Events to be synced and All-Day is a good indication of a vacation.  
 
