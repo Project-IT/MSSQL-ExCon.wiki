@@ -18,6 +18,7 @@ This code relies on the following repositories
 * com.atlassian.*
 * javax.*
 * com.google.code.gson
+* jtds.sourceforge.net
 ___
 ## Compilation
 It is recommended to compile this code using the Atlassian SDK Command 'atlas-mvn package' (without quotes.
